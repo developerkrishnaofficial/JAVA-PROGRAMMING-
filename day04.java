@@ -1,7 +1,7 @@
 
 import java.util.*;
 
-public class DAY4 {
+public class day04 {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
