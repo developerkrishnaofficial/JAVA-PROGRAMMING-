@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class day1 {
+public class day01 {
 public static void main(String[] args) {
 
     // 1. Printing output using print()
