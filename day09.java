@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class day9 {
+public class day09 {
 
     static Scanner sc = new Scanner(System.in);
 
