@@ -1,7 +1,7 @@
 
 // 17. OPERATORS IN JAVA
 
-public class day3 {
+public class day03 {
 
     public static void main(String[] args) {
 
