@@ -1,0 +1,61 @@
+import java.util.Scanner;
+
+public class day14 {
+
+    static Scanner sc = new Scanner(System.in);
+
+    public static void main(String[] args) {
+
+        // Q1();
+        // Q2();
+        // Q3();
+        // Q4();
+        Q5();
+
+    }
+
+    // Q1. Print a line of stars of given length (e.g., *****) using String repeat.
+    static void Q1() {
+        System.out.print("Enter number of stars: ");
+        int n = sc.nextInt();
+        System.out.println("*".repeat(n));
+    }
+
+    // Q2. Print a solid square block of stars (e.g., 4x4) using single loop and repeat.
+    static void Q2() {
+        System.out.print("Enter size of square: ");
+        int n = sc.nextInt();
+        for (int i = 1; i <= n; i++) {
+            System.out.println("* ".repeat(n));
+        }
+    }
+
+    // Q3. Print an increasing triangle pattern using single loop (e.g., *, **, ***).
+    static void Q3() {
+        System.out.print("Enter number of rows: ");
+        int n = sc.nextInt();
+        for (int i = 1; i <= n; i++) {
+            System.out.println("* ".repeat(i));
+        }
+    }
+
+    // Q4. Print a decreasing triangle pattern (e.g., ***, **, *).
+    static void Q4() {
+        System.out.print("Enter number of rows: ");
+        int n = sc.nextInt();
+        for (int i = n; i >= 1; i--) {
+            System.out.println("* ".repeat(i));
+        }
+    }
+
+    // Q5. Print number sequence rows (e.g., 1, 12, 123, 1234).
+    static void Q5() {
+        System.out.print("Enter number of rows: ");
+        int n = sc.nextInt();
+        String str = "";
+        for (int i = 1; i <= n; i++) {
+            str += i + " ";
+            System.out.println(str);
+        }
+    }
+}
